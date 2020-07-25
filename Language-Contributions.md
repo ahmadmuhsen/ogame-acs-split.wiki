@@ -61,3 +61,6 @@ If you're familiar with JSON files, then adding a new language would require you
 You can copy one of the existing language objects, assign it the new language code and translate the values of each key. After creating the pull request, our team will review the addition and add the new language to the system. 
 
 **In case you don't want to contribute via github**, go to the languages [google drive folder](https://drive.google.com/drive/folders/1K6bOVGG2S4DPHRkOVpAAB65G9qfoxp0E?usp=sharing) and download the "New Language Template" spreadsheet. The spreadsheet will have three columns: `key`, `english_value`, `new_value`. You will be translating the `english_value` column and filling it in `new_value`. After the translations are done, you can send the file to the contact information listed at the end of this page and the team will review and add the language.
+
+## Contact Information
+If you chose to contribute by using the spreadsheets instead of pull requests, you can send the spreadsheet to the following email: ahmad-muhsen@outlook.com.
