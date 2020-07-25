@@ -1,0 +1,1 @@
+Page for adding languages, will be edited later.
