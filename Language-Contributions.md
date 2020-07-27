@@ -71,4 +71,4 @@ If you chose to contribute by using the spreadsheets instead of pull requests, y
 
 ## Contributors
 ### Balkan
-* Marko Mavrinac `Full Translation`
+* Marko Mavrinac (Savage) `Full Translation`
