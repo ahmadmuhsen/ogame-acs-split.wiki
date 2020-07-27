@@ -1,5 +1,9 @@
 ## Introduction
-The system currently supports the English language only. If you wish to contribute in improving language support in the system, whether by adding a new language or editing the text of an existing one, please read this section for instructions.
+The system currently supports the following languages:
+* English
+* Balkan
+
+If you wish to contribute in improving language support in the system, whether by adding a new language or editing the text of an existing one, please read this section for instructions.
 
 ### Ways to contribute
 
@@ -64,3 +68,7 @@ You can copy one of the existing language objects, assign it the new language co
 
 ## Contact Information
 If you chose to contribute by using the spreadsheets instead of pull requests, you can send the spreadsheet to the following email: ahmad-muhsen@outlook.com.
+
+## Contributors
+### Balkan
+* Marko Mavrinac `Full Translation`
