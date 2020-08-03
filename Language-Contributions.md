@@ -41,7 +41,7 @@ You will only be editing the `value` part of the key-value object. Choose the la
 **In case you don't want to contribute via github**, go to the languages [google drive folder](https://drive.google.com/drive/folders/1K6bOVGG2S4DPHRkOVpAAB65G9qfoxp0E?usp=sharing) and download the language spreadsheet you want. The spreadsheet will have two columns, `key` and `value`. You will only be editing the `value` column. After the modifications are done, you can send the file to the contact information listed at the end of this page and the team will review and apply the modifications.
 
 ## Adding New Languages
-If you're familiar with JSON files, then adding a new language would require you add a new language filein the [language folder](https://github.com/ahmadmuhsen/ogame-acs-split/blob/develop/src/I18n). Adding a new language would look like this:
+If you're familiar with JSON files, then adding a new language would require you add a new language file in the [language folder](https://github.com/ahmadmuhsen/ogame-acs-split/blob/develop/src/I18n). Adding a new language would look like this:
 
 ```
 {
