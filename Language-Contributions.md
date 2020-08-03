@@ -2,6 +2,7 @@
 The system currently supports the following languages:
 * English
 * Balkan
+* Danish
 
 If you wish to contribute in improving language support in the system, whether by adding a new language or editing the text of an existing one, please read this section for instructions.
 
@@ -72,3 +73,6 @@ If you chose to contribute by using the spreadsheets instead of pull requests, y
 ## Contributors
 ### Balkan
 * [Marko Mavrinac](https://github.com/markomavrinac) (Savage) `Full Translation`
+
+### Danish
+* [Erik Ruhmanis](https://github.com/erik2310) `Full Translation`
