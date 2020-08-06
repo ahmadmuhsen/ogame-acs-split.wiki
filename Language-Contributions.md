@@ -61,7 +61,7 @@ If you chose to contribute by using the spreadsheets instead of pull requests, y
 
 ## Contributors
 ### Balkan
-* [Marko Mavrinac](https://github.com/markomavrinac) (Savage) `Full Translation`
+* [Marko Mavrinac](https://github.com/markomavrinac) (Savage) `Full Translation + Revision`
 
 ### Danish
 * [Erik Ruhmanis](https://github.com/erik2310) `Full Translation`
