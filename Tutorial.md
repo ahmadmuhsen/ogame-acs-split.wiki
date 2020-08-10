@@ -12,6 +12,8 @@ When you first open the tool, it will prompt you to choose what side are you on,
 
 You will now be directed to the tool with empty information. You now will have to add your first report. Naturally, you would first add any Combat Reports and all the Recycle Reports associated with your attack. After you enter the key in text field on the top of the page, press `+Add` for the report to be loaded from the OGame Servers. 
 
+**Note:** Debris picked up by Reapers after combat will not be included in the Net Split if you enter the Combat Report Key. If you need that debris to be included in the Net Split, **you need to enter the Recycle Report key that belongs to the Reaper Pickup.**
+
 ![Add Key](https://acssplit.com/images/add-key.png)
 
 You can also add you own Custom Reports. Click on `+Add Custom Report` to start creating a new one.
