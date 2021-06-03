@@ -3,6 +3,7 @@ The system currently supports the following languages:
 * English
 * Balkan
 * Danish
+* French
 
 If you wish to contribute in improving language support in the system, whether by adding a new language or editing the text of an existing one, please read this section for instructions.
 
@@ -65,3 +66,6 @@ If you chose to contribute by using the spreadsheets instead of pull requests, y
 
 ### Danish
 * [Erik Ruhmanis](https://github.com/erik2310) `Full Translation`
+
+### French
+* [Phenix](https://board.fr.ogame.gameforge.com/wcf/index.php?user/412960-phenix/) `Full Translation`
